@@ -4,7 +4,7 @@ Fresh hiring posts shared directly by founders, engineering managers, and team l
 
 ⭐ **Star this repo** to bookmark it · 🔔 **[Get instant Telegram alerts + 1-tap Gmail apply on HiringSonar](https://hiringsonar.com/?ref=github-repo)** · 🧪 **[Try matching your resume with zero signup](https://hiringsonar.com/#try)**
 
-_Last updated: **07 Dec 2026 20:07 UTC** · Showing **100** fresh posts from the last 72 hours._
+_Last updated: **07 Dec 2026 20:11 UTC** · Showing **100** fresh posts from the last 72 hours._
 
 ---
 
