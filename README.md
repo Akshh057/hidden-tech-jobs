@@ -4,7 +4,7 @@ Fresh hiring posts shared directly by founders, engineering managers, and team l
 
 ⭐ **Star this repo** to bookmark it · 🔔 **[Get instant Telegram alerts + 1-tap Gmail apply on HiringSonar](https://hiringsonar.com/?ref=github-repo)** · 🧪 **[Try matching your resume with zero signup](https://hiringsonar.com/#try)**
 
-_Last updated: **11 Dec 2026 02:59 UTC** · Showing **100** fresh posts from the last 72 hours._
+_Last updated: **11 Dec 2026 20:23 UTC** · Showing **100** fresh posts from the last 72 hours._
 
 ---
 
@@ -12,98 +12,97 @@ _Last updated: **11 Dec 2026 02:59 UTC** · Showing **100** fresh posts from the
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Mirza Kaisher Baig** | Survey Programmer And Lead Survey Programmer | Remote (India) | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/4c045298c3665fc6/survey-programmer-and-lead-survey-programmer-mirza-kaisher-baig?ref=github-repo) |
-| **Direct Hire** | Data Engineer Pythonjobs Data Engineering | Chennai | LinkedIn post | 14h ago | [Direct Gmail →](https://hiringsonar.com/jobs/173dc7ae4d91cdb2/data-engineer-pythonjobs-data-engineering-direct-hire?ref=github-repo) |
-| **Tekpillar** | Adas ML Engineer | Bengaluru | LinkedIn post | 14h ago | [Direct Gmail →](https://hiringsonar.com/jobs/5eaa61ada4c5f972/adas-ml-engineer-tekpillar?ref=github-repo) |
-| **Remote  AiBridze Technologies** | Passionate Developer | Remote (India) | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/ebc8a4a3a65938a8/passionate-developer-remote-aibridze-technologies?ref=github-repo) |
-| **Yogesh Dhanwade** | Full Stack | Pune | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/9ac2f6bf5294598e/full-stack-yogesh-dhanwade?ref=github-repo) |
-| **Truechip** | Senior Verification Engineer At Truechip | Bengaluru | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/7ef8d50456b5d33e/senior-verification-engineer-at-truechip-truechip?ref=github-repo) |
-| **TEKNIKOZ  TEKNIKOZ** | Experienced Staff Engineer | Bengaluru | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c601e8fa503e5182/experienced-staff-engineer-teknikoz-teknikoz?ref=github-repo) |
-| **Teknikoz** | Experienced Associate Principal Engineer | Bengaluru | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/1e7865a5357f2331/experienced-associate-principal-engineer-teknikoz?ref=github-repo) |
-| **Thewitslab** | QA Engineer | Mumbai | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/024d99822af459b8/qa-engineer-thewitslab?ref=github-repo) |
-| **Cloudrack** | Wearehiring Softwaredevelopmentintern | Chennai | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c222d92728291922/wearehiring-softwaredevelopmentintern-cloudrack?ref=github-repo) |
-| **Cielhr** | Rotating & Package Design Engineer (le / Kp) | Delhi NCR | LinkedIn post | 17h ago | [Direct Gmail →](https://hiringsonar.com/jobs/32ce15d184370dfb/rotating-package-design-engineer-le-kp-cielhr?ref=github-repo) |
-| **Sumagoinfotech** | NET Developer | Pune | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c20e08bf2fcb9b8d/net-developer-sumagoinfotech?ref=github-repo) |
-| **Publicissapient** | Azure Data Engineers | Bengaluru | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/aa3fb8e3b806e6e2/azure-data-engineers-publicissapient?ref=github-repo) |
-| **Recoillife** | AI Developer Intern | Remote (India) | LinkedIn post | 19h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2ca1da9d2f42aa2a/ai-developer-intern-recoillife?ref=github-repo) |
-| **Rajeshwari Palaniappan** | Power Bi & Microsoft Fabric Developer | India (Various / Flexible) | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/88b878fa9b5efb81/power-bi-microsoft-fabric-developer-rajeshwari-palaniappan?ref=github-repo) |
-| **ðð'ðð ðððððð** | Campaign Developer | Bengaluru | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/091d3ff3115e6897/campaign-developer?ref=github-repo) |
-| **Xanika Infotech** | Senior Software Engineer | Remote | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/7c002a53e8921965/senior-software-engineer-xanika-infotech?ref=github-repo) |
-| **Vegam** | QA Automation Engineer | Bengaluru | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/34710a1fd826a385/qa-automation-engineer-vegam?ref=github-repo) |
-| **Arridae Infosec Pvt. Ltd.** | Cybersecurity SOC Intern | Kolkata | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/132a776ce9c0aba8/cybersecurity-soc-intern-arridae-infosec-pvt-ltd?ref=github-repo) |
-| **EY GDS** | Data Engineer (Snowflake Developer / AWS Data Engineer) | Hyderabad | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/350aa10c219765c6/data-engineer-snowflake-developer-aws-data-engineer-ey-gds?ref=github-repo) |
-| **** Logical Soft Tech Pvt** | Flutter Developer | Indore | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/d9cad25e4f0282bd/flutter-developer-logical-soft-tech-pvt?ref=github-repo) |
-| **Csiglobal** | Kafkaengineer Apachekafka | Hyderabad | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/d3f744d2bf008719/kafkaengineer-apachekafka-csiglobal?ref=github-repo) |
-| **Tech Mahindra** | Data Engineer | Bengaluru | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/582e149b7beb73b7/data-engineer-tech-mahindra?ref=github-repo) |
-| **Srssolutions** | Java Full Stack Developer (java + Angular) | Bengaluru | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/5201037a2d0884f4/java-full-stack-developer-java-angular-srssolutions?ref=github-repo) |
-| **Astricatechnologies** | Soc Analyst L2 | Bengaluru | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/68de26dc46a8a185/soc-analyst-l2-astricatechnologies?ref=github-repo) |
-| **Phoenix Info Solution** | React Developer | Bengaluru | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c3dac50b76692800/react-developer-phoenix-info-solution?ref=github-repo) |
-| **Appsotix IT Hub** | Software role | Pune | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/5388db6617fbaae2/software-role-appsotix-it-hub?ref=github-repo) |
-| **KreditBee** | QA Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/8b5170610ec08b22/qa-engineer-kreditbee?ref=github-repo) |
-| **AaraTech Inc.** | Data Analyst | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/afa5790dc5e648ef/data-analyst-aaratech-inc?ref=github-repo) |
-| **Carnation Infotech Pvt Ltd** | Multiple Openings (FACETS, Data Science, DevOps, AWS, and more) | Trivandrum | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/b515227d977f5961/multiple-openings-facets-data-science-devops-aws-and-more-carnation-infotech-pvt?ref=github-repo) |
-| **Dhrruv Singh** | Engineering Manager & Director of Engineering | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/c987d91c97d67793/engineering-manager-director-of-engineering-dhrruv-singh?ref=github-repo) |
-| **CarDekho** | Product Analyst - Associate / Senior Associate | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/2567fb30d9155e24/product-analyst-associate-senior-associate-cardekho?ref=github-repo) |
-| **ValueAdd Research and Analytics Solutions** | Full Stack Developer | Mumbai | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/75f2298a1c036c7e/full-stack-developer-valueadd-research-and-analytics-solutions?ref=github-repo) |
-| **Zestindiait** | Walk-in Drive – NET Developers | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/e465808ec96a7dc2/walk-in-drive-net-developers-zestindiait?ref=github-repo) |
-| **Aakansha Soni** | Backend Engineer | Delhi NCR | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/e6e3ac282e790931/backend-engineer-aakansha-soni?ref=github-repo) |
+| **Shivam Sharma** | Experienced Full Stack Developer | Hyderabad | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/1e94b2a8b9dcbcdf/experienced-full-stack-developer-shivam-sharma?ref=github-repo) |
+| **PURNA CHANDER RACHA** | Aisolutionlead Agenticai | Bengaluru | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f466495febcbda08/aisolutionlead-agenticai-purna-chander-racha?ref=github-repo) |
+| **PURNA CHANDER RACHA** | Leadaiarchitect Qad | Pune | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/1ede01cf0954b1dd/leadaiarchitect-qad-purna-chander-racha?ref=github-repo) |
+| **PURNA CHANDER RACHA** | Aioperationalizationlead Machinify | Bengaluru | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/00411600be64843c/aioperationalizationlead-machinify-purna-chander-racha?ref=github-repo) |
+| **Aptita** | Manager .Net Full Stack Developer | Hyderabad | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/50eb1e7c5f548db6/manager-net-full-stack-developer-aptita?ref=github-repo) |
+| **Sadhana IT Solutions** | Software Engineer | Pune | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/e163a72b5c51ac2a/software-engineer-sadhana-it-solutions?ref=github-repo) |
+| **Rushikesh Patil** | QA Automation Engineer | Ahmedabad | LinkedIn post | 10h ago | [Direct Gmail →](https://hiringsonar.com/jobs/ba3c82fa5b461778/qa-automation-engineer-rushikesh-patil?ref=github-repo) |
+| **unknown** | AI Engineer I and AI Engineer II | Gurugram | LinkedIn post | 11h ago | [Direct Gmail →](https://hiringsonar.com/jobs/ba0112737e0aa443/ai-engineer-i-and-ai-engineer-ii-unknown?ref=github-repo) |
+| **Anytime Fitness India** | Data Analyst | Delhi NCR | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/61c9f3210a917bce/data-analyst-anytime-fitness-india?ref=github-repo) |
+| **Americanchase** | Associate System Engineer | Indore | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/81851aa71919931e/associate-system-engineer-americanchase?ref=github-repo) |
+| **Twsol** | Software Development Engineers | Bengaluru | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/84906ccaec6f87c2/software-development-engineers-twsol?ref=github-repo) |
+| **Fractal** | Azure Data Engineer | Bengaluru | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/3520ee71575cd49b/azure-data-engineer-fractal?ref=github-repo) |
+| **Vyze Inc** | Backend Developers | Remote (India) | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/14139b12ea910da0/backend-developers-vyze-inc?ref=github-repo) |
+| **Talentaspire** | Senior Full Stack Developer | Chandigarh | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/681adc3880ed1523/senior-full-stack-developer-talentaspire?ref=github-repo) |
+| **Stripe** | Product Manager, Global Self-Serve Product | Remote | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/9a519f03c31bfe02/product-manager-global-self-serve-product-stripe?ref=github-repo) |
+| **Siemens Energy** | Data Engineer | Pune | LinkedIn post | 14h ago | [Direct Gmail →](https://hiringsonar.com/jobs/3d3f9709dbea3a83/data-engineer-siemens-energy?ref=github-repo) |
+| **Bitcot** | Passionate Python Developer | Indore | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/a62a6330b4999ce2/passionate-python-developer-bitcot?ref=github-repo) |
+| **Phoenixinfosolution** | React Developer We Are Looking For An | Bengaluru | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/0144c1f88637a8df/react-developer-we-are-looking-for-an-phoenixinfosolution?ref=github-repo) |
+| **Techno-Facts** | Java Software Engineer | Delhi NCR | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c4749347335eb5f4/java-software-engineer-techno-facts?ref=github-repo) |
+| **RayonWeb Solutions** | Software Developer / Engineer | Remote | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/176dc11f7df86064/software-developer-engineer-rayonweb-solutions?ref=github-repo) |
+| **Infinite** | Cloudengineer Telcocloud Openshift | Bengaluru | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/07e80d8b0ac0b89d/cloudengineer-telcocloud-openshift-infinite?ref=github-repo) |
+| **Cyber Culture LLC** | Cyber Threat Engineer | Remote | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f7ad22b3ec482a91/cyber-threat-engineer-cyber-culture-llc?ref=github-repo) |
+| **Ilinktalent** | Enthusiastic Engineer | Chennai | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/72b8612fe6ebd3ef/enthusiastic-engineer-ilinktalent?ref=github-repo) |
+| **Binqle** | Hands-on Backend Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/c3c517e1aa9a3241/hands-on-backend-engineer-binqle?ref=github-repo) |
+| **Mirza Kaisher Baig** | Survey Programmer And Lead Survey Programmer | Remote (India) | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4c045298c3665fc6/survey-programmer-and-lead-survey-programmer-mirza-kaisher-baig?ref=github-repo) |
+| **TekPillar** | Transaction-Level Modeling Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/afc72a1c1b8f1841/transaction-level-modeling-engineer-tekpillar?ref=github-repo) |
+| **Envision Integrated Services Pvt** | Nc Programming Engineer – Tebis | Chennai | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/f850875549e83ca5/nc-programming-engineer-tebis-envision-integrated-services-pvt?ref=github-repo) |
+| **Direct Hire** | Data Engineer Pythonjobs Data Engineering | Chennai | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/173dc7ae4d91cdb2/data-engineer-pythonjobs-data-engineering-direct-hire?ref=github-repo) |
+| **Tekpillar** | Adas ML Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/5eaa61ada4c5f972/adas-ml-engineer-tekpillar?ref=github-repo) |
+| **Remote  AiBridze Technologies** | Passionate Developer | Remote (India) | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/ebc8a4a3a65938a8/passionate-developer-remote-aibridze-technologies?ref=github-repo) |
+| **Yogesh Dhanwade** | Full Stack | Pune | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/9ac2f6bf5294598e/full-stack-yogesh-dhanwade?ref=github-repo) |
+| **Truechip** | Senior Verification Engineer At Truechip | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/7ef8d50456b5d33e/senior-verification-engineer-at-truechip-truechip?ref=github-repo) |
+| **TEKNIKOZ  TEKNIKOZ** | Experienced Staff Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/c601e8fa503e5182/experienced-staff-engineer-teknikoz-teknikoz?ref=github-repo) |
+| **Teknikoz** | Experienced Staff Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/6622673348b23992/experienced-staff-engineer-teknikoz?ref=github-repo) |
+| **Teknikoz** | Experienced Associate Principal Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/1e7865a5357f2331/experienced-associate-principal-engineer-teknikoz?ref=github-repo) |
 
 ## 🇺🇸 United States — Fresh Hidden Startup & Tech Roles
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **RulesIQ** | Senior Data Engineer – AWS & MLOps | New York | LinkedIn post | 7h ago | [Direct Gmail →](https://hiringsonar.com/jobs/5550a52c3b3aeb5f/senior-data-engineer-aws-mlops-rulesiq?ref=github-repo) |
-| **Charanjeet Singh** | GCP Data Architect (Contract) - Onsite | Seattle | LinkedIn post | 8h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2ab2373528079074/gcp-data-architect-contract-onsite-charanjeet-singh?ref=github-repo) |
-| **Aceolution** | Artificial Intelligence Engineer | United States | LinkedIn post | 8h ago | [Direct Gmail →](https://hiringsonar.com/jobs/471408a85974fe0b/artificial-intelligence-engineer-aceolution?ref=github-repo) |
-| **Cuboid IT Solutions** | Front-End Developer | Atlanta | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/5d6b510ba230e258/front-end-developer-cuboid-it-solutions?ref=github-repo) |
-| **Broome** | Founding Engineer | San Francisco | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/65f596ede6c52446/founding-engineer-broome?ref=github-repo) |
+| **Global IT Family LLC** | Senior Data Modeler / Data Architect | Boston | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/411686e09372fa1e/senior-data-modeler-data-architect-global-it-family-llc?ref=github-repo) |
+| **RulesIQ** | Senior Data Engineer – AWS & MLOps | New York | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/5550a52c3b3aeb5f/senior-data-engineer-aws-mlops-rulesiq?ref=github-repo) |
+| **Charanjeet Singh** | GCP Data Architect (Contract) - Onsite | Seattle | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/2ab2373528079074/gcp-data-architect-contract-onsite-charanjeet-singh?ref=github-repo) |
+| **Aceolution** | Artificial Intelligence Engineer | United States | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/471408a85974fe0b/artificial-intelligence-engineer-aceolution?ref=github-repo) |
 
 ## 🇪🇺 UK & Europe — Fresh Hidden Tech Roles
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Csiglobal** | Java Full Stack Developer – Github Copilot | London | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/8f25431703f7f030/java-full-stack-developer-github-copilot-csiglobal?ref=github-repo) |
-| **ABTech Sol** | Angular Front-End Engineer | Vienna | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/73fc8ba8ff116f3b/angular-front-end-engineer-abtech-sol?ref=github-repo) |
+| **Science For Change** | Environmental Data Science Intern | Barcelona | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/eec07d662823d3a1/environmental-data-science-intern-science-for-change?ref=github-repo) |
+| **Csiglobal** | Java Full Stack Developer – Github Copilot | London | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/8f25431703f7f030/java-full-stack-developer-github-copilot-csiglobal?ref=github-repo) |
 
 ## 🌍 Global Remote — Work From Anywhere
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Vaco** | Intermediate-level Platform Engineer | Remote / Flexible | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2a586628efb26c87/intermediate-level-platform-engineer-vaco?ref=github-repo) |
-| **Divyanshi Shukla** | Technical Trainers – Chhattisgarh | Remote / Flexible | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/00845fea377c7119/technical-trainers-chhattisgarh-divyanshi-shukla?ref=github-repo) |
-| **Fermioniq** | Scientific Software Engineer | Remote / Flexible | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/b4be27a6df853bb6/scientific-software-engineer-fermioniq?ref=github-repo) |
-| **Velansys** | Associate Technical AI | Remote / Flexible | LinkedIn post | 14h ago | [Direct Gmail →](https://hiringsonar.com/jobs/57093c831d0080d9/associate-technical-ai-velansys?ref=github-repo) |
-| **Safa Fitness Club** | Fitness Product Manager | Islamabad | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/8948503dd375728e/fitness-product-manager-safa-fitness-club?ref=github-repo) |
-| **Unoiatech** | Quality Analyst (qa) – Remote | Remote (Worldwide) | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/03dca6fa654160bc/quality-analyst-qa-remote-unoiatech?ref=github-repo) |
-| **Devox Technologies  Devox Technologies** | React Native Developer | Remote / Flexible | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/a869a8771accdda6/react-native-developer-devox-technologies-devox-technologies?ref=github-repo) |
-| **OneSource Consulting** | Product Owner Cybersecurity Testing & Exposure Management | Brussels | LinkedIn post | 19h ago | [Direct Gmail →](https://hiringsonar.com/jobs/75907350a4d7b57d/product-owner-cybersecurity-testing-exposure-management-onesource-consulting?ref=github-repo) |
-| **ICS Global Soft** | SAP BTP CPI Developer | Remote | LinkedIn post | 19h ago | [Direct Gmail →](https://hiringsonar.com/jobs/4e03c89a152e7c61/sap-btp-cpi-developer-ics-global-soft?ref=github-repo) |
-| **Danfoss** | Senior Engineer | Oragadam | LinkedIn post | 19h ago | [Direct Gmail →](https://hiringsonar.com/jobs/4ea47f43a423e66f/senior-engineer-danfoss?ref=github-repo) |
-| **Myvaliant** | Software Engineer Automationtesting | Remote / Flexible | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/7af96c2e9188674e/software-engineer-automationtesting-myvaliant?ref=github-repo) |
-| **Techvantage.ai** | Fresher Hiring 2027 | Trivandrum | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/733c65ffee839690/fresher-hiring-2027-techvantage-ai?ref=github-repo) |
-| **Test Engineer Grazitti Interactive** | Passionate Test Engineer | Remote / Flexible | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/0ebf491605cc1347/passionate-test-engineer-test-engineer-grazitti-interactive?ref=github-repo) |
-| **Bati Devi** | Power Bi Developer | Remote (Worldwide) | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/86b13fdbee8e5d0c/power-bi-developer-bati-devi?ref=github-repo) |
-| **Generative AI Engineer Cyrino** | Generative AI Engineer | Remote / Flexible | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/3851d7f96363c3f2/generative-ai-engineer-generative-ai-engineer-cyrino?ref=github-repo) |
-| **Mohit kumar** | Detail-oriented QA Test Engineer | Remote / Flexible | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/a52eb2f70d71a831/detail-oriented-qa-test-engineer-mohit-kumar?ref=github-repo) |
-| **AiBridze Technologies** | Python + AI/ML Developer | Remote | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c165c1fcef29ee7b/python-ai-ml-developer-aibridze-technologies?ref=github-repo) |
-| **Codeunderscore** | Nowhiring Qaautomation Automationtesting | Remote (Worldwide) | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/54fdc1b46c5dcf2f/nowhiring-qaautomation-automationtesting-codeunderscore?ref=github-repo) |
-| **Eteaminc** | Data Engineer Â Azure Databricks We Are Loo | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/cafc7be64a0fb910/data-engineer-azure-databricks-we-are-loo-eteaminc?ref=github-repo) |
-| **FutureTechVista** | Junior Software Developer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/f56534e3eda96bfd/junior-software-developer-futuretechvista?ref=github-repo) |
-| **All Iraq Jobs** | Tetra Radio Engineer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/79568a8f5cf8293b/tetra-radio-engineer-all-iraq-jobs?ref=github-repo) |
-| **Netlink** | Aijobs Netlink | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/675fdd08da8df504/aijobs-netlink-netlink?ref=github-repo) |
-| **Simplified Global** | Senior Java Full Stack Engineer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/f02b8783e94759c0/senior-java-full-stack-engineer-simplified-global?ref=github-repo) |
-| **Techshore** | Senior Elixir Developer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/150407d4de3ae9a1/senior-elixir-developer-techshore?ref=github-repo) |
-| **SPAR Technology Services Pvt Ltd** | Snowflake Developer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/504e3bd54d9166c3/snowflake-developer-spar-technology-services-pvt-ltd?ref=github-repo) |
-| **Carnation Infotech Pvt Ltd** | Senior PHP Developer (Laravel) | Lucknow | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/65b371cae63990ac/senior-php-developer-laravel-carnation-infotech-pvt-ltd?ref=github-repo) |
-| **Lucid Tech** | Pythondeveloper Juniordeveloper | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/644c89037c547354/pythondeveloper-juniordeveloper-lucid-tech?ref=github-repo) |
-| **Edureka** | Pythontraining Corporatetraining Pythonprogramming | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/88dd8fb1ef78d467/pythontraining-corporatetraining-pythonprogramming-edureka?ref=github-repo) |
-| **Indnix** | Head Of Construction Qa/qc | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/bcfa94a732b74a2b/head-of-construction-qa-qc-indnix?ref=github-repo) |
-| **Atb-Jobs** | Senior Platform Engineer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/83f1f736304bbc64/senior-platform-engineer-atb-jobs?ref=github-repo) |
-| **Deloitte** | Experienced Angular UI Lead/ Manager | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/bffa8e1b0962b99c/experienced-angular-ui-lead-manager-deloitte?ref=github-repo) |
-| **Polluxa** | Data Analyst At Polluxa | Remote (Worldwide) | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/1077ed5eb5c87131/data-analyst-at-polluxa-polluxa?ref=github-repo) |
-| **Devadvantages** | Data Engineering Databricks | Remote (Worldwide) | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/c84fb2661fe344b5/data-engineering-databricks-devadvantages?ref=github-repo) |
-| **Medhatechverse** | NET Developer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0adfe402a1e38333/net-developer-medhatechverse?ref=github-repo) |
-| **Tojan Faisal Izzat** | Mobile Engineer | Remote (Worldwide) | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0835b6c3d788cb08/mobile-engineer-tojan-faisal-izzat?ref=github-repo) |
+| **Alight Solutions** | AI/ML Architect | Remote | LinkedIn post | 9h ago | [Direct Gmail →](https://hiringsonar.com/jobs/e70721fd2ff43798/ai-ml-architect-alight-solutions?ref=github-repo) |
+| **Talent21 Management and Shared Services Pvt Ltd** | AI Platform Ops Engineer | Colombo | LinkedIn post | 11h ago | [Direct Gmail →](https://hiringsonar.com/jobs/679b2ad6e8792a8e/ai-platform-ops-engineer-talent21-management-and-shared-services-pvt-ltd?ref=github-repo) |
+| **Devox Technologies** | React Native Developer | Lahore | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/6fe3eb5f6a6b4b94/react-native-developer-devox-technologies?ref=github-repo) |
+| **Ewebworld** | Salesforce Developer | Remote | LinkedIn post | 12h ago | [Direct Gmail →](https://hiringsonar.com/jobs/046beb614a665709/salesforce-developer-ewebworld?ref=github-repo) |
+| **Ratehub Inc** | DevOps / Site Reliability Engineer | Remote | Hacker News | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/7530636116b884ae/devops-site-reliability-engineer-ratehub-inc?ref=github-repo) |
+| **Data Engineering  Softvil Technologies** | Engineer – Data Engineering | Remote / Flexible | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/5cb6482e1bedbad2/engineer-data-engineering-data-engineering-softvil-technologies?ref=github-repo) |
+| **SAP Minds Consulting** | AI Solution Architect – Agentic AI & GenAI | Remote | LinkedIn post | 14h ago | [Direct Gmail →](https://hiringsonar.com/jobs/c1f722ce67ff37e4/ai-solution-architect-agentic-ai-genai-sap-minds-consulting?ref=github-repo) |
+| **Agorz** | Sqa Engineer Softwaretesting | Remote / Flexible | LinkedIn post | 14h ago | [Direct Gmail →](https://hiringsonar.com/jobs/051a122cfce3e12f/sqa-engineer-softwaretesting-agorz?ref=github-repo) |
+| **InfoSpeed** | Senior SAP EWM Functional Consultant | Remote | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/af19593bcf86d766/senior-sap-ewm-functional-consultant-infospeed?ref=github-repo) |
+| **Vested** | Senior Data Analyst | Gandhinagar | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/aa0607934414810e/senior-data-analyst-vested?ref=github-repo) |
+| **Jointhashworks** | Ui/ux Designer | Remote (Worldwide) | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2e136a9696f40bed/ui-ux-designer-jointhashworks?ref=github-repo) |
+| **GM IT Solution** | Senior QA Engineer | Remote | LinkedIn post | 17h ago | [Direct Gmail →](https://hiringsonar.com/jobs/eb664d4d17071a38/senior-qa-engineer-gm-it-solution?ref=github-repo) |
+| **Webkorps** | Salesforce Developer (Freelancer) | Remote | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/d44844d2c964534f/salesforce-developer-freelancer-webkorps?ref=github-repo) |
+| **TrustedTrucks** | Senior Blockchain Engineer | Remote | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/81bb1f59a12856b6/senior-blockchain-engineer-trustedtrucks?ref=github-repo) |
+| **Naveen C** | Observability Software Engineer – Logging Platform | Remote | LinkedIn post | 23h ago | [Direct Gmail →](https://hiringsonar.com/jobs/21479103e43ac92c/observability-software-engineer-logging-platform-naveen-c?ref=github-repo) |
+| **Global IT Family LLC** | Senior Java Full Stack Engineer – Programmer 5 | Columbus | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/f26c1521917de9ee/senior-java-full-stack-engineer-programmer-5-global-it-family-llc?ref=github-repo) |
+| **ENSIL GROUP** | Artificial Intelligence (AI) & Digital Signal Processing (DSP) Engineer | Markham | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/7b976205151c0d81/artificial-intelligence-ai-digital-signal-processing-dsp-engineer-ensil-group?ref=github-repo) |
+| **AIDAS TECHNOLOGIES INC** | Mlintern Machinelearning | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/3cfd3fd22be105d3/mlintern-machinelearning-aidas-technologies-inc?ref=github-repo) |
+| **Onsite  MACH Consultants** | UX Designer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/909c8ef1663a6433/ux-designer-onsite-mach-consultants?ref=github-repo) |
+| **Thinklusive** | Hands-on Developer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/94cfd48e1e583b8d/hands-on-developer-thinklusive?ref=github-repo) |
+| **Paige Millington** | Platform Engineer | Markham | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/2a586628efb26c87/platform-engineer-paige-millington?ref=github-repo) |
+| **Latinum HR** | Engineering Manager – Core E-commerce (Java) | Kuwait | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/7edcdf7f802d18e9/engineering-manager-core-e-commerce-java-latinum-hr?ref=github-repo) |
+| **Divyanshi Shukla** | Technical Trainers – Chhattisgarh | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/00845fea377c7119/technical-trainers-chhattisgarh-divyanshi-shukla?ref=github-repo) |
+| **Fermioniq** | Scientific Software Engineer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/b4be27a6df853bb6/scientific-software-engineer-fermioniq?ref=github-repo) |
+| **Camzyinfotech** | Senior Frontend Developer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0bf6b5e40238f305/senior-frontend-developer-camzyinfotech?ref=github-repo) |
+| **Velansys** | Associate Technical AI | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/57093c831d0080d9/associate-technical-ai-velansys?ref=github-repo) |
+| **Corecruitment** | Refrigeration Engineers | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/8c42ac849aadd1e1/refrigeration-engineers-corecruitment?ref=github-repo) |
+| **Excelize** | Revitmep Mepengineer | Remote (Worldwide) | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/b96a7fab12462d9e/revitmep-mepengineer-excelize?ref=github-repo) |
+| **Safa Fitness Club** | Fitness Product Manager | Islamabad | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/8948503dd375728e/fitness-product-manager-safa-fitness-club?ref=github-repo) |
+| **Unoiatech** | Quality Analyst (qa) – Remote | Remote (Worldwide) | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/03dca6fa654160bc/quality-analyst-qa-remote-unoiatech?ref=github-repo) |
+| **Vchip-Global** | Junior Analog Layout Engineer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/423edc38f5355412/junior-analog-layout-engineer-vchip-global?ref=github-repo) |
+| **Keymech** | Experienced Pcb Design Engineer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/8abbab2e2e25e469/experienced-pcb-design-engineer-keymech?ref=github-repo) |
+| **Devox Technologies  Devox Technologies** | React Native Developer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/a869a8771accdda6/react-native-developer-devox-technologies-devox-technologies?ref=github-repo) |
+| **OneSource Consulting** | Product Owner Cybersecurity Testing & Exposure Management | Brussels | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/75907350a4d7b57d/product-owner-cybersecurity-testing-exposure-management-onesource-consulting?ref=github-repo) |
+| **ICS Global Soft** | SAP BTP CPI Developer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4e03c89a152e7c61/sap-btp-cpi-developer-ics-global-soft?ref=github-repo) |
 
 ---
 
