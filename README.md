@@ -4,7 +4,7 @@ Fresh hiring posts shared directly by founders, engineering managers, and team l
 
 ⭐ **Star this repo** to bookmark it · 🔔 **[Get instant Telegram alerts + 1-tap Gmail apply on HiringSonar](https://hiringsonar.com/?ref=github-repo)** · 🧪 **[Try matching your resume with zero signup](https://hiringsonar.com/#try)**
 
-_Last updated: **20 Dec 2026 22:59 UTC** · Showing **100** fresh posts from the last 72 hours._
+_Last updated: **21 Dec 2026 03:34 UTC** · Showing **100** fresh posts from the last 72 hours._
 
 ---
 
@@ -12,10 +12,10 @@ _Last updated: **20 Dec 2026 22:59 UTC** · Showing **100** fresh posts from the
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **UIDAI** | Young Professional | Bengaluru | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/dfac1eec3bec43b2/young-professional-uidai?ref=github-repo) |
-| **Icad** | Dammam Icad Leading Construction | Hyderabad | LinkedIn post | 17h ago | [Direct Gmail →](https://hiringsonar.com/jobs/9cb72b6ede85c473/dammam-icad-leading-construction-icad?ref=github-repo) |
-| **Tekpillar** | Engineer | Bengaluru | LinkedIn post | 19h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2f4c461bc804b4b2/engineer-tekpillar?ref=github-repo) |
-| **Krishpar** | Senior Test Engineer (cards & Payments) | Pune | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/00afa466f6de246f/senior-test-engineer-cards-payments-krishpar?ref=github-repo) |
+| **UIDAI** | Young Professional | Bengaluru | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/dfac1eec3bec43b2/young-professional-uidai?ref=github-repo) |
+| **Icad** | Dammam Icad Leading Construction | Hyderabad | LinkedIn post | 21h ago | [Direct Gmail →](https://hiringsonar.com/jobs/9cb72b6ede85c473/dammam-icad-leading-construction-icad?ref=github-repo) |
+| **Tekpillar** | Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/2f4c461bc804b4b2/engineer-tekpillar?ref=github-repo) |
+| **Krishpar** | Senior Test Engineer (cards & Payments) | Pune | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/00afa466f6de246f/senior-test-engineer-cards-payments-krishpar?ref=github-repo) |
 | **Lavesh Jain** | QA Manual Testing Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/c7af7d19efcc4719/qa-manual-testing-engineer-lavesh-jain?ref=github-repo) |
 | **Astrea Recruitment** | Senior Node.js Developer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/a99135b11ff7a9cc/senior-node-js-developer-astrea-recruitment?ref=github-repo) |
 | **Cisco** | IT Software Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/d1fdd303e5176ed7/it-software-engineer-cisco?ref=github-repo) |
@@ -34,7 +34,7 @@ _Last updated: **20 Dec 2026 22:59 UTC** · Showing **100** fresh posts from the
 | **Clouddaystech** | Python Developer Intern | Pune | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/95815a7cd7fb4541/python-developer-intern-clouddaystech?ref=github-repo) |
 | **Inov8-Solutions** | Exceptional Full Stack Technical Architect | Remote / Hybrid (Pune | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/87d2422fbd996457/exceptional-full-stack-technical-architect-inov8-solutions?ref=github-repo) |
 | **Dataresolve** | Principal Endpoint Security Architect (dlp) | Delhi NCR | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/55e65f344afba473/principal-endpoint-security-architect-dlp-dataresolve?ref=github-repo) |
-| **Titantechnology** | Network Engineer | Remote / Hybrid (Mumbai | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/939692169fef207a/network-engineer-titantechnology?ref=github-repo) |
+| **Titantechnology** | Network Engineer | Remote / Hybrid (Mumbai | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/939692169fef207a/network-engineer-titantechnology?ref=github-repo) |
 | **Policyadvisor** | Devops & Cloud Security Engineer | Pune | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/7b7c19ca17766ff7/devops-cloud-security-engineer-policyadvisor?ref=github-repo) |
 | **Cyber Infrastructure (CIS)** | NET Developer / Digital Marketing Intern | Indore | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/58252df993b0aaae/net-developer-digital-marketing-intern-cyber-infrastructure-cis?ref=github-repo) |
 | **Sunfire Technologies Pvt. Ltd.** | DevOps / Infrastructure / AI Engineers and Architects | Pune | LinkedIn post | 2d ago | [Direct Gmail →](https://hiringsonar.com/jobs/c631a5b3cf7d63ec/devops-infrastructure-ai-engineers-and-architects-sunfire-technologies-pvt-ltd?ref=github-repo) |
@@ -52,10 +52,10 @@ _Last updated: **20 Dec 2026 22:59 UTC** · Showing **100** fresh posts from the
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Astrea-Bg** | Quality Automation Engineer | Remote / Flexible | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/9bd74abadb9da126/quality-automation-engineer-astrea-bg?ref=github-repo) |
-| **SourceBae** | Senior / Lead QA Playwright Automation Test Engineer | Remote | LinkedIn post | 13h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f17892fd25400e4f/senior-lead-qa-playwright-automation-test-engineer-sourcebae?ref=github-repo) |
-| **Dione** | AI Engineer | Remote / Flexible | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2d933f0806a61a98/ai-engineer-dione?ref=github-repo) |
-| **Direct Hire** | Autocad Engineer (3d) | Remote / Flexible | LinkedIn post | 19h ago | [Direct Gmail →](https://hiringsonar.com/jobs/d72cf9b0fa73ef52/autocad-engineer-3d-direct-hire?ref=github-repo) |
+| **Astrea-Bg** | Quality Automation Engineer | Remote / Flexible | LinkedIn post | 17h ago | [Direct Gmail →](https://hiringsonar.com/jobs/9bd74abadb9da126/quality-automation-engineer-astrea-bg?ref=github-repo) |
+| **SourceBae** | Senior / Lead QA Playwright Automation Test Engineer | Remote | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f17892fd25400e4f/senior-lead-qa-playwright-automation-test-engineer-sourcebae?ref=github-repo) |
+| **Dione** | AI Engineer | Remote / Flexible | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/2d933f0806a61a98/ai-engineer-dione?ref=github-repo) |
+| **Direct Hire** | Autocad Engineer (3d) | Remote / Flexible | LinkedIn post | 23h ago | [Direct Gmail →](https://hiringsonar.com/jobs/d72cf9b0fa73ef52/autocad-engineer-3d-direct-hire?ref=github-repo) |
 | **Health Data Movers** | Integration Engineer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/bae699f05c1c2b3e/integration-engineer-health-data-movers?ref=github-repo) |
 | **Amer Salem** | Java Developer | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/123d24c850255e9d/java-developer-amer-salem?ref=github-repo) |
 | **Global Cybersecurity Jobs** | L1 Soc Analyst | Remote / Flexible | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/206babd55da3c764/l1-soc-analyst-global-cybersecurity-jobs?ref=github-repo) |
