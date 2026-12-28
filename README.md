@@ -4,7 +4,7 @@ Fresh hiring posts shared directly by founders, engineering managers, and team l
 
 ⭐ **Star this repo** to bookmark it · 🔔 **[Get instant Telegram alerts + 1-tap Gmail apply on HiringSonar](https://hiringsonar.com/?ref=github-repo)** · 🧪 **[Try matching your resume with zero signup](https://hiringsonar.com/#try)**
 
-_Last updated: **27 Dec 2026 21:47 UTC** · Showing **100** fresh posts from the last 72 hours._
+_Last updated: **28 Dec 2026 01:53 UTC** · Showing **100** fresh posts from the last 72 hours._
 
 ---
 
@@ -12,9 +12,11 @@ _Last updated: **27 Dec 2026 21:47 UTC** · Showing **100** fresh posts from the
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Startup team** | Subject: Senior Solutions Architect, Generative AI (JR2025060) – Gurugram | Delhi NCR | LinkedIn post | 11h ago | [Direct Gmail →](https://hiringsonar.com/jobs/0ce0e9e23e30db14/subject-senior-solutions-architect-generative-ai-jr2025060-gurugram?ref=github-repo) |
-| **VY Systems** | Automation Test Engineer / QA SDET | Hyderabad | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/df916e68f2e11b5b/automation-test-engineer-qa-sdet-vy-systems?ref=github-repo) |
-| **FN7** | Senior Data Engineer | Bengaluru | LinkedIn post | 18h ago | [Direct Gmail →](https://hiringsonar.com/jobs/eced6ac3b3080f04/senior-data-engineer-fn7?ref=github-repo) |
+| **EQUALL** | Product Manager | Bengaluru | LinkedIn post | 8h ago | [Direct Gmail →](https://hiringsonar.com/jobs/6da5d9f2ab8b6f78/product-manager-equall?ref=github-repo) |
+| **Omka Tech** | Junior AI Engineer | Noida | LinkedIn post | 11h ago | [Direct Gmail →](https://hiringsonar.com/jobs/79c4a7394d01574a/junior-ai-engineer-omka-tech?ref=github-repo) |
+| **Startup team** | Subject: Senior Solutions Architect, Generative AI (JR2025060) – Gurugram | Delhi NCR | LinkedIn post | 15h ago | [Direct Gmail →](https://hiringsonar.com/jobs/0ce0e9e23e30db14/subject-senior-solutions-architect-generative-ai-jr2025060-gurugram?ref=github-repo) |
+| **VY Systems** | Automation Test Engineer / QA SDET | Hyderabad | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/df916e68f2e11b5b/automation-test-engineer-qa-sdet-vy-systems?ref=github-repo) |
+| **FN7** | Senior Data Engineer | Bengaluru | LinkedIn post | 22h ago | [Direct Gmail →](https://hiringsonar.com/jobs/eced6ac3b3080f04/senior-data-engineer-fn7?ref=github-repo) |
 | **Omkatech** | Junior AI Engineer (Freshers Welcome) | Delhi NCR | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/7269addc002a885e/junior-ai-engineer-freshers-welcome-omkatech?ref=github-repo) |
 | **Startup team** | Data Engineer | Bengaluru | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/fd2ed92aefb54c1e/data-engineer?ref=github-repo) |
 | **Startup team** | Shopify Developer | Gurugram | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/0b2d642ba9011f5a/shopify-developer?ref=github-repo) |
@@ -45,8 +47,6 @@ _Last updated: **27 Dec 2026 21:47 UTC** · Showing **100** fresh posts from the
 | **Brain Technosys Pvt** | Jr. Flutter Developer – Trainee | Delhi NCR | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/bc4bbb75c9f60842/jr-flutter-developer-trainee-brain-technosys-pvt?ref=github-repo) |
 | **Nrinnovium** | Salesforce Developer | Bengaluru | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/47cf45f31b564e7f/salesforce-developer-nrinnovium?ref=github-repo) |
 | **Ascendion** | Data Testing Lead | Bengaluru | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/e86677deeebc9c75/data-testing-lead-ascendion?ref=github-repo) |
-| **Admedia** | Node.js Full Stack Developer | Remote (India) | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/db36ad7b43292a9f/node-js-full-stack-developer-admedia?ref=github-repo) |
-| **Pratititech** | Test Engineer | Pune | LinkedIn post | 3d ago | [Direct Gmail →](https://hiringsonar.com/jobs/f48ee4980aa2b5a2/test-engineer-pratititech?ref=github-repo) |
 
 ## 🇺🇸 United States — Fresh Hidden Startup & Tech Roles
 
@@ -64,10 +64,10 @@ _Last updated: **27 Dec 2026 21:47 UTC** · Showing **100** fresh posts from the
 
 | Company | Role | Location | Source | Posted | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Talentarabia** | Senior Java Full Stack Developer | Remote | LinkedIn post | 10h ago | [Direct Gmail →](https://hiringsonar.com/jobs/b55ad000d18010bb/senior-java-full-stack-developer-talentarabia?ref=github-repo) |
-| **Startup team** | AI Developer – Generative AI / LLM / Rag | Remote | LinkedIn post | 14h ago | [Direct Gmail →](https://hiringsonar.com/jobs/e86871be9b60ef10/ai-developer-generative-ai-llm-rag?ref=github-repo) |
-| **AdMedia** | QA Automation Engineer | Remote | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/4ad38bb125e769bb/qa-automation-engineer-admedia?ref=github-repo) |
-| **Alascon Contracting Company** | Fresh Graduate Engineers | Remote | LinkedIn post | 16h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f057970a5db3c29f/fresh-graduate-engineers-alascon-contracting-company?ref=github-repo) |
+| **Startup team** | Data Analyst (Fresh Graduate) | Remote | LinkedIn post | 11h ago | [Direct Gmail →](https://hiringsonar.com/jobs/070780098de7678d/data-analyst-fresh-graduate?ref=github-repo) |
+| **Startup team** | AI Developer – Generative AI / LLM / Rag | Remote | LinkedIn post | 19h ago | [Direct Gmail →](https://hiringsonar.com/jobs/e86871be9b60ef10/ai-developer-generative-ai-llm-rag?ref=github-repo) |
+| **AdMedia** | QA Automation Engineer | Remote | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/4ad38bb125e769bb/qa-automation-engineer-admedia?ref=github-repo) |
+| **Alascon Contracting Company** | Fresh Graduate Engineers | Remote | LinkedIn post | 20h ago | [Direct Gmail →](https://hiringsonar.com/jobs/f057970a5db3c29f/fresh-graduate-engineers-alascon-contracting-company?ref=github-repo) |
 | **Polluxa** | Product Manager Intern | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/4620e1122a8b6049/product-manager-intern-polluxa?ref=github-repo) |
 | **InfoBay.AI** | QA Trainee – UMI Project | Lucknow | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/8ff1f85e94670937/qa-trainee-umi-project-infobay-ai?ref=github-repo) |
 | **Startup team** | AI Engineer | Remote | LinkedIn post | 1d ago | [Direct Gmail →](https://hiringsonar.com/jobs/63f13e84dbc9a357/ai-engineer?ref=github-repo) |
